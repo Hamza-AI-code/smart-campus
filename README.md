@@ -135,23 +135,6 @@ Dashboard      Dashboard
 
 ---
 
-# 📸 Screenshots
-
-> Add screenshots of your application here.
-
-### 🎓 Role Selection
-
-<img src="images/role-selection.png" width="250">
-
-### 🔐 Login Screen
-
-<img src="images/login.png" width="250">
-
-### 🏠 Dashboard
-
-<img src="images/dashboard.png" width="250">
-
----
 
 # 📂 Project Structure
 
