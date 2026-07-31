@@ -178,6 +178,6 @@ Through this project, I gained practical experience in:
 
 📧 zaidihamza1373@gmail.com
 
-💼 LinkedIn: https://linkedin.com/in/hamza-zaidi
+💼 LinkedIn: www.linkedin.com/in/hamza-zaidi-789b84262
 
 ⭐ If you enjoyed this project, consider giving it a **Star** on GitHub!
